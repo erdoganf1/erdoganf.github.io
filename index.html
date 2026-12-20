@@ -43,11 +43,11 @@
     .radiation-emblem::before,.radiation-emblem::after{content:"";position:absolute;border-radius:50%}
     .radiation-emblem::before{inset:0;background:conic-gradient(from -30deg,var(--gold) 0deg 60deg,transparent 60deg 120deg,var(--gold) 120deg 180deg,transparent 180deg 240deg,var(--gold) 240deg 300deg,transparent 300deg 360deg);mask:radial-gradient(circle,transparent 0 33%,#000 34%);-webkit-mask:radial-gradient(circle,transparent 0 33%,#000 34%)}
     .radiation-emblem::after{width:7px;height:7px;background:var(--gold);left:50%;top:50%;transform:translate(-50%,-50%)}
-    .about-figure{margin:30px 0 0;max-width:460px}
+    .about-figure{margin:16px 0 24px;max-width:460px}
     .about-figure img{display:block;width:100%;height:auto;border:1px solid var(--line)}
     .about-figure figcaption{margin-top:10px;font-size:.82rem;line-height:1.5;color:var(--muted)}
     .thomas-photo{object-position:center 40%}
-    @media(max-width:850px){.about-figure{margin-top:25px;max-width:620px}}
+    @media(max-width:850px){.about-figure{margin-top:16px;max-width:620px}}
     @media(max-width:480px){.radiation-emblem{width:26px;height:26px}.radiation-emblem::after{width:6px;height:6px}}
   </style>
 </head>
@@ -83,8 +83,8 @@
   </section>
   <section id="about" class="section">
     <div class="container editorial">
-      <div class="section-label"><span class="kicker">About</span><h2>Engineering reliable materials under extreme conditions.</h2>
-        <figure class="about-figure"><img src="about-materials.webp" width="1536" height="1024" loading="lazy" alt="Illustrative ceramic and composite material specimens in a laboratory setting"></figure>
+      <div class="section-label"><span class="kicker">About</span>
+        <figure class="about-figure"><img src="about-materials.webp" width="1536" height="1024" loading="lazy" alt="Illustrative ceramic and composite material specimens in a laboratory setting"></figure><h2>Engineering reliable materials under extreme conditions.</h2>
       </div>
       <div class="about-content">
         <p class="leading">I am a Research Scientist, Laboratory Manager, and Adjunct Assistant Professor in the Department of Mechanical and Nuclear Engineering at Virginia Commonwealth University (VCU), where I investigate materials performance under extreme nuclear environments.</p>
