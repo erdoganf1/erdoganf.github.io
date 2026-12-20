@@ -10,6 +10,20 @@
   <link rel="stylesheet" href="styles.css?v=20261220-2">
   <style>/* Critical portrait sizing prevents stale stylesheet overflow. */ .hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}.hero-graphic{min-width:0;justify-self:center;width:min(100%,420px)}.hero-portrait{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1/1.05;object-fit:cover;object-position:center 42%;border:1px solid #627782}@media(max-width:850px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-graphic{width:min(100%,390px);justify-self:start}}@media(max-width:480px){.hero-graphic{width:min(100%,330px)}}.appointments dl>div{display:block;padding:15px 0}.appointments dt{color:var(--ink);font-size:1rem;font-weight:700;line-height:1.5}.appointments dd{margin-top:4px;font-size:.92rem;color:var(--muted);font-weight:400}</style>
   <script src="script.js" defer></script>
+
+  <style>
+    .news-section{background:#fff;border-top:1px solid var(--line)}
+    .news-feature{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:start;border-top:3px solid var(--teal);padding:30px 0 0}
+    .news-figure{margin:0;min-width:0}
+    .news-figure a{display:block}
+    .news-figure img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1/1;border:1px solid var(--line)}
+    .news-figure figcaption{font-size:.85rem;color:var(--muted);line-height:1.5;padding-top:12px}
+    .news-copy h3{font-family:var(--heading);font-size:clamp(1.75rem,3vw,2.45rem);font-weight:500;letter-spacing:-.025em;line-height:1.16;margin:0 0 19px}
+    .news-copy>p:not(.milestone-date){color:var(--muted);font-size:1rem;line-height:1.65}
+    .news-copy>p a{font-weight:600}
+    .news-button{margin-top:4px}
+    @media(max-width:850px){.news-feature{grid-template-columns:minmax(0,1fr);gap:25px}.news-figure{max-width:520px}.news-copy h3{font-size:1.85rem}}
+  </style>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
@@ -18,7 +32,7 @@
     <a href="#home" class="brand" aria-label="Furkan Erdogan, home"><span class="mark" aria-hidden="true">FE</span><span>Furkan Erdogan<span class="brand-sub">Nuclear materials research</span></span></a>
     <button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">Menu</button>
     <nav id="navigation" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching &amp; mentoring</a><a href="#news">Recognition</a><a href="#contact" class="nav-contact">Contact</a>
+      <a href="#about">About</a><a href="#news">News</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#recognition">Recognition</a><a href="#contact" class="nav-contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -77,6 +91,29 @@
       </div>
     </div>
   </section>
+
+  <section id="news" class="section news-section">
+    <div class="container">
+      <div class="section-intro"><div><span class="kicker">News</span><h2>Latest news</h2></div><p>Student achievements, research milestones, and updates.</p></div>
+      <article class="news-feature">
+        <figure class="news-figure">
+          <a href="roy-g-post-scholarships-2027.webp" target="_blank" rel="noopener noreferrer" aria-label="View the full 2027 Roy G. Post Foundation Scholarship announcement graphic">
+            <img src="roy-g-post-scholarships-2027.webp" width="1280" height="1280" loading="lazy" alt="2027 Roy G. Post Foundation Scholarship recipients from VCU's MSI³ Project: Tyrell Simmons, Melis Yildiz Sakarya, Matei Boanca, Jennifer Nguyen, and Thomas Gruszkos.">
+          </a>
+          <figcaption>Five VCU students working under the MSI³ Project received the 2027 Roy G. Post Foundation Scholarship.</figcaption>
+        </figure>
+        <div class="news-copy">
+          <p class="milestone-date"><time datetime="2026-12">December 2026</time> · Student achievements</p>
+          <h3>Five VCU students receive 2027 Roy G. Post Foundation Scholarships</h3>
+          <p>I am proud to share that three undergraduate researchers I mentor, <a href="https://www.linkedin.com/in/jennifer-nguyen28/" target="_blank" rel="noopener noreferrer">Jennifer Nguyen</a>, <a href="https://www.linkedin.com/in/matei-boanca-b0a539386/" target="_blank" rel="noopener noreferrer">Matei Boanca</a>, and <a href="https://www.linkedin.com/in/thomas-gruszkos-7486a5386/" target="_blank" rel="noopener noreferrer">Thomas Gruszkos</a>, have been selected as recipients of the 2027 Roy G. Post Foundation Scholarship. They will present their research at <a href="https://www.linkedin.com/company/wm-symposia-inc/" target="_blank" rel="noopener noreferrer">Waste Management Symposia</a> in Phoenix, Arizona, in March 2027.</p>
+          <p>Their research focuses on advanced, multifunctional radiation shielding materials with improved shielding effectiveness, mechanical integrity, and thermal performance for nuclear engineering and waste management applications.</p>
+          <p>I also congratulate <a href="https://www.linkedin.com/in/melisyildizsakarya/" target="_blank" rel="noopener noreferrer">Melis Yildiz Sakarya</a>, with whom I collaborate on radiation shielding design for radioisotope casks, and <a href="https://www.linkedin.com/in/tyrell-simmons/" target="_blank" rel="noopener noreferrer">Tyrell Simmons</a>, both Ph.D. students in VCU's Department of Mechanical and Nuclear Engineering, on receiving the same scholarship.</p>
+          <p>Congratulations to all five recipients, and thank you to the Roy G. Post Foundation for investing in the next generation of nuclear professionals. I am also grateful to <a href="https://www.linkedin.com/in/braden-goddard-vcu/" target="_blank" rel="noopener noreferrer">Dr. Braden Goddard</a> and <a href="https://www.linkedin.com/in/zeyun-wu-6b703ab/" target="_blank" rel="noopener noreferrer">Dr. Zeyun Wu</a> for their continued support, collaboration, and valuable research opportunities for our students through the MSI³ Project.</p>
+          <a class="button outline news-button" href="https://zwu1.org/msi3-project/" target="_blank" rel="noopener noreferrer">Explore the MSI³ Project</a>
+        </div>
+      </article>
+    </div>
+  </section>
   <section id="research" class="section research-section">
     <div class="container">
       <div class="section-intro"><div><span class="kicker">Research</span><h2>Research areas</h2></div><p>Understanding structure–property relationships to improve material performance, durability, and radiation protection.</p></div>
@@ -119,7 +156,7 @@
       <div class="about-content"><p class="leading">My approach to engineering education emphasizes critical thinking, experimental inquiry, and applying fundamental principles to real-world challenges.</p><p>At VCU, I lead and mentor a research team of undergraduate and graduate students working on nuclear materials, radiation protection, and related experimental research. I guide students in project development, experimental design, data analysis, manuscript preparation, and scientific presentations. As an Adjunct Assistant Professor, I teach Probabilistic Risk Assessment for Nuclear Operations.</p><div class="teaching-topics"><h3>Current course</h3><p><strong>Probabilistic Risk Assessment for Nuclear Operations</strong><br>Virginia Commonwealth University</p><h3>Teaching interests</h3><ul><li>Nuclear materials and radiation protection</li><li>Materials for extreme environments</li><li>Experimental methods and characterization</li><li>Nuclear safety and engineering risk assessment</li></ul></div></div>
     </div>
   </section>
-  <section id="news" class="section">
+  <section id="recognition" class="section">
     <div class="container">
       <div class="section-intro"><div><span class="kicker">Recognition</span><h2>Research milestones</h2></div><p>Selected academic achievements and professional contributions.</p></div>
       <div class="milestones">
