@@ -150,6 +150,16 @@
 @media(max-width:850px){.news-intro-actions{justify-content:flex-start}.home-news-slide{grid-template-columns:minmax(0,1fr);gap:24px}.home-news-slide .news-figure{max-width:100%}.news-carousel-controls{justify-content:flex-start}}
 @media(max-width:480px){.news-carousel-controls{gap:8px}.news-slide-btn{padding:8px 10px}.home-news-slide .news-copy h3{font-size:1.65rem}}
 </style>
+<style>
+#research .research-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#research .research-card p{margin-bottom:0}
+.research-cta{margin:24px 0 0}
+.research-skills{margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
+.research-skills .skills-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 35px}
+.research-skills .skills-list>div{display:block;min-width:0;padding:15px 0;border-bottom:1px solid var(--line)}
+.research-skills .skills-list dt{margin:0 0 6px}
+@media(max-width:850px){#research .research-grid,.research-skills .skills-list{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
@@ -158,7 +168,7 @@
     <a href="#home" class="brand" aria-label="Furkan Erdogan, home"><span class="mark" aria-hidden="true"><span class="radiation-emblem"></span></span><span>Furkan Erdogan<span class="brand-sub">Nuclear materials research</span></span></a>
     <button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">Menu</button>
     <nav id="navigation" aria-label="Main navigation">
-      <a href="#about">About</a><a href="news.html">News</a><a href="#research">Research</a><a href="projects.html">Projects</a><a href="students.html">Students</a><a href="#publications">Publications</a><a href="conferences.html">Conferences</a><a href="#teaching">Teaching</a><a href="#recognition">Recognition</a><a href="#contact" class="nav-contact">Contact</a>
+      <a href="#about">About</a><a href="news.html">News</a><a href="projects.html">Research Projects</a><a href="students.html">Students</a><a href="#publications">Publications</a><a href="conferences.html">Conferences</a><a href="#teaching">Teaching</a><a href="#recognition">Recognition</a><a href="#contact" class="nav-contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -255,13 +265,13 @@
     <div class="container">
       <div class="section-intro"><div><span class="kicker">Research</span><h2>Research areas</h2></div><p>Understanding structure–property relationships to improve material performance, durability, and radiation protection.</p></div>
       <div class="research-grid">
-        <article class="research-card"><div class="research-symbol shield" aria-hidden="true"><span></span><span></span><span></span></div><h3>Multifunctional radiation shielding</h3><p>Developing UHTC-reinforced polymer composites and high-density concrete for gamma-ray and neutron shielding, with emphasis on mechanical integrity and thermal performance.</p><a href="#publications">Related publications</a></article>
-        <article class="research-card"><div class="research-symbol materials" aria-hidden="true"><span></span><span></span><span></span></div><h3>Advanced materials &amp; interfaces</h3><p>Engineering advanced ceramics and composite materials through surface modification, interfacial design, and processing, and establishing structure–property relationships through experimental characterization.</p><a href="#publications">Related publications</a></article>
-        <article class="research-card"><div class="research-symbol risk" aria-hidden="true"><span></span><span></span><span></span></div><h3>Nuclear safety &amp; risk assessment</h3><p>Applying fault tree analysis and related risk assessment methods to radioactive-material transportation and the safe management of nuclear materials.</p><a href="#publications">Related publications</a></article>
-        <article class="research-card"><div class="research-symbol corrosion" aria-hidden="true"><span></span><span></span><span></span></div><h3>High-temperature corrosion &amp; oxidation</h3><p>Investigating molten-salt compatibility, electrochemical corrosion, and degradation of UHTCs, Hastelloy superalloys, and stainless steels, alongside steam oxidation of FeCrAl alloys for accident-tolerant fuel cladding. Research connects corrosion kinetics, oxide-layer evolution, and microstructural changes to material durability.</p><a href="#publications">Related publications</a></article>
+        <article class="research-card"><div class="research-symbol shield" aria-hidden="true"><span></span><span></span><span></span></div><h3>Multifunctional radiation shielding</h3><p>Developing UHTC-reinforced polymer composites and high-density concrete for gamma-ray and neutron shielding, with emphasis on mechanical integrity and thermal performance.</p></article>
+        <article class="research-card"><div class="research-symbol materials" aria-hidden="true"><span></span><span></span><span></span></div><h3>Advanced materials &amp; interfaces</h3><p>Engineering advanced ceramics and composite materials through surface modification, interfacial design, and processing, and establishing structure–property relationships through experimental characterization.</p></article>
+        <article class="research-card"><div class="research-symbol risk" aria-hidden="true"><span></span><span></span><span></span></div><h3>Nuclear safety &amp; risk assessment</h3><p>Applying fault tree analysis and related risk assessment methods to radioactive-material transportation and the safe management of nuclear materials.</p></article>
+        <article class="research-card"><div class="research-symbol corrosion" aria-hidden="true"><span></span><span></span><span></span></div><h3>High-temperature corrosion &amp; oxidation</h3><p>Investigating molten-salt compatibility, electrochemical corrosion, and degradation of UHTCs, Hastelloy superalloys, and stainless steels, alongside steam oxidation of FeCrAl alloys for accident-tolerant fuel cladding. Research connects corrosion kinetics, oxide-layer evolution, and microstructural changes to material durability.</p></article>
       </div>
-      <div class="methods">
-        <div><h3>Experimental approach</h3><p>Material design and fabrication are connected to experimental evidence through characterization, testing, and engineering analysis.</p></div>
+      <p class="research-cta"><a class="button outline" href="projects.html">Explore Research Projects</a></p>
+      <div class="research-skills">
         <div class="technical-skills"><h3>Technical Skills</h3><dl class="skills-list"><div><dt>Material Characterization</dt><dd>SEM, XRD, XRF, XPS, TEM, FTIR, Raman Spectroscopy, AFM, Profilometer</dd></div><div><dt>Corrosion Analysis</dt><dd>Electrochemical Impedance Spectroscopy (EIS), Immersion Corrosion Testing, Gravimetric Analysis, Oxidation Kinetics, Molten Salt Exposure Testing, High-Temperature Steam Oxidation, Hot Corrosion &amp; High-Temperature Degradation</dd></div><div><dt>Mechanical Testing</dt><dd>Hardness, Tensile, Compression</dd></div><div><dt>Radiation Science</dt><dd>HPGe &amp; NaI Detectors, Radiation Shielding Design, Dose Assessment, Scintillation Detectors, Ionization Chambers, Gas Proportional Counters, MCNP</dd></div><div><dt>Programming &amp; Software</dt><dd>Python, MATLAB, SolidWorks, Fusion 360, ImageJ, InterSpec, Origin</dd></div><div><dt>Risk Analysis</dt><dd>Fault Tree Analysis (FTA), Hazard Analysis, Occupational Safety, DEMATEL</dd></div></dl></div>
       </div>
     </div>
