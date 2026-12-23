@@ -9,7 +9,7 @@
   <meta property="og:type" content="website"><meta property="og:site_name" content="Furkan Erdogan"><meta property="og:title" content="Publications | Furkan Erdogan, Ph.D."><meta property="og:description" content="Journal articles, conference papers, dissertations and theses by Furkan Erdogan."><meta property="og:url" content="https://erdoganf.org/publications.html"><meta property="og:image" content="https://erdoganf.org/furkan-erdogan.webp">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://erdoganf.org/publications.html#page","url":"https://erdoganf.org/publications.html","name":"Publications | Furkan Erdogan, Ph.D.","isPartOf":{"@id":"https://erdoganf.org/#website"},"about":{"@id":"https://erdoganf.org/#person"},"inLanguage":"en"}</script>
   <link rel="stylesheet" href="styles.css?v=20261220-2">
-  <script src="script.js" defer></script><script src="publication-search.js" defer></script>
+  <script src="script.js?v=20261223-nav1" defer></script><script src="publication-search.js" defer></script>
   <style>.mark{display:grid;place-items:center;background:var(--navy);color:var(--gold)}.radiation-emblem{width:29px;height:29px;position:relative;display:block}.radiation-emblem::before,.radiation-emblem::after{content:"";position:absolute;border-radius:50%}.radiation-emblem::before{inset:0;background:conic-gradient(from -30deg,var(--gold) 0deg 60deg,transparent 60deg 120deg,var(--gold) 120deg 180deg,transparent 180deg 240deg,var(--gold) 240deg 300deg,transparent 300deg 360deg);mask:radial-gradient(circle,transparent 0 33%,#000 34%);-webkit-mask:radial-gradient(circle,transparent 0 33%,#000 34%)}.radiation-emblem::after{width:7px;height:7px;background:var(--gold);left:50%;top:50%;transform:translate(-50%,-50%)}
 @media(min-width:851px) and (max-width:1350px){.header-inner{min-height:69px}.menu{display:block}.header-inner nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:18px 28px;flex-direction:column;align-items:stretch;box-shadow:0 12px 15px #142d3e15}.header-inner nav.open{display:flex}.header-inner nav a{font-size:16px;padding:8px}.header-inner nav .nav-contact{border:0}}
 .header-inner nav .nav-current{color:var(--teal);text-decoration:underline;text-underline-offset:5px}
@@ -17,10 +17,38 @@
   .publication-hero{background:var(--deep);color:white;padding:60px 0 56px}.publication-hero .kicker{color:var(--gold)}.publication-hero h1{font-size:clamp(2.8rem,5vw,4.5rem);margin:18px 0}.publication-hero p{max-width:800px;color:#c7d3d8;font-size:1.08rem;margin:0}
   .publication-page{padding:44px 0 70px}.publication-search-controls{display:flex;gap:14px;flex-wrap:wrap;align-items:end;margin:20px 0}.publication-search-controls label{display:flex;flex-direction:column;gap:6px;font-size:.88rem;font-weight:bold}.publication-search-controls label:first-child{flex:1;min-width:220px}.publication-search-controls input,.publication-search-controls select{padding:10px 12px;min-height:42px;border:1px solid var(--line);background:white;color:var(--ink);font:inherit;border-radius:2px}.publication-search-controls input:focus,.publication-search-controls select:focus{outline:2px solid var(--teal);outline-offset:2px}.publication-count{color:var(--muted);font-size:.88rem;margin:12px 0}.publication-empty{padding:24px 0;color:var(--muted)}.publication-page .publication-controls{margin:20px 0 12px}.publication-page .publication-footer{margin-top:32px}
   </style>
+  <link rel="stylesheet" href="navigation.css?v=20261223-nav1">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="container header-inner"><a href="/#home" class="brand" aria-label="Furkan Erdogan, home"><span class="mark" aria-hidden="true"><span class="radiation-emblem"></span></span><span>Furkan Erdogan<span class="brand-sub">Nuclear materials research</span></span></a><button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="/#about">About</a><a href="news.html">News</a><a href="projects.html">Research Projects</a><a href="students.html">Students</a><a href="publications.html" class="nav-current" aria-current="page">Publications</a><a href="conferences.html">Conferences</a><a href="/#teaching">Teaching</a><a href="/#recognition">Recognition</a><a href="/#contact" class="nav-contact">Contact</a></nav></div></header>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/#home" class="brand" aria-label="Furkan Erdogan, home"><span class="mark" aria-hidden="true"><span class="radiation-emblem"></span></span><span>Furkan Erdogan<span class="brand-sub">Nuclear materials research</span></span></a>
+    <div class="header-nav">
+      <nav class="primary-navigation" aria-label="Primary navigation">
+        <a href="/#about" data-nav-key="about">About</a>
+        <a href="news.html" data-nav-key="news">News</a>
+        <a href="projects.html" data-nav-key="projects">Research Projects</a>
+        <a href="students.html" data-nav-key="students">Students</a>
+        <a href="publications.html" data-nav-key="publications" class="nav-current" aria-current="page">Publications</a>
+      </nav>
+      <div class="menu-wrap">
+        <button type="button" class="menu" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation">Menu<span class="menu-chevron" aria-hidden="true"></span></button>
+        <nav id="navigation" class="full-navigation" aria-label="All sections">
+          <a href="/#about" data-nav-key="about">About</a>
+          <a href="news.html" data-nav-key="news">News</a>
+          <a href="projects.html" data-nav-key="projects">Research Projects</a>
+          <a href="students.html" data-nav-key="students">Students</a>
+          <a href="publications.html" data-nav-key="publications" class="nav-current" aria-current="page">Publications</a>
+          <a href="conferences.html" data-nav-key="conferences">Conferences</a>
+          <a href="/#teaching" data-nav-key="teaching">Teaching</a>
+          <a href="/#recognition" data-nav-key="recognition">Recognition</a>
+          <a href="/#contact" data-nav-key="contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
 <main id="main">
   <section class="publication-hero">
     <div class="container"><span class="kicker">Scholarly work</span><h1>Publications</h1><p>Journal articles, conference contributions, dissertations, and theses in advanced nuclear materials, radiation shielding, corrosion, and nuclear safety.</p></div>

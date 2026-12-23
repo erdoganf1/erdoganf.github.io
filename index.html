@@ -92,7 +92,7 @@
   </script>
   <link rel="stylesheet" href="styles.css?v=20261220-2">
   <style>/* Critical portrait sizing prevents stale stylesheet overflow. */ .hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}.hero-graphic{min-width:0;justify-self:center;width:min(100%,420px)}.hero-portrait{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1/1.05;object-fit:cover;object-position:center 42%;border:1px solid #627782}@media(max-width:850px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-graphic{width:min(100%,390px);justify-self:start}}@media(max-width:480px){.hero-graphic{width:min(100%,330px)}}.appointments dl>div{display:block;padding:15px 0}.appointments dt{color:var(--ink);font-size:1rem;font-weight:700;line-height:1.5}.appointments dd{margin-top:4px;font-size:.92rem;color:var(--muted);font-weight:400}</style>
-  <script src="script.js" defer></script>
+  <script src="script.js?v=20261223-nav1" defer></script>
 
   <style>
     .news-section{background:#fff;border-top:1px solid var(--line)}
@@ -160,16 +160,36 @@
 .research-skills .skills-list dt{margin:0 0 6px}
 @media(max-width:850px){#research .research-grid,.research-skills .skills-list{grid-template-columns:minmax(0,1fr)}}
 </style>
+  <link rel="stylesheet" href="navigation.css?v=20261223-nav1">
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
 <header class="site-header">
   <div class="container header-inner">
     <a href="#home" class="brand" aria-label="Furkan Erdogan, home"><span class="mark" aria-hidden="true"><span class="radiation-emblem"></span></span><span>Furkan Erdogan<span class="brand-sub">Nuclear materials research</span></span></a>
-    <button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">Menu</button>
-    <nav id="navigation" aria-label="Main navigation">
-      <a href="#about">About</a><a href="news.html">News</a><a href="projects.html">Research Projects</a><a href="students.html">Students</a><a href="publications.html">Publications</a><a href="conferences.html">Conferences</a><a href="#teaching">Teaching</a><a href="#recognition">Recognition</a><a href="#contact" class="nav-contact">Contact</a>
-    </nav>
+    <div class="header-nav">
+      <nav class="primary-navigation" aria-label="Primary navigation">
+        <a href="#about" data-nav-key="about" class="nav-current" aria-current="location">About</a>
+        <a href="news.html" data-nav-key="news">News</a>
+        <a href="projects.html" data-nav-key="projects">Research Projects</a>
+        <a href="students.html" data-nav-key="students">Students</a>
+        <a href="publications.html" data-nav-key="publications">Publications</a>
+      </nav>
+      <div class="menu-wrap">
+        <button type="button" class="menu" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation">Menu<span class="menu-chevron" aria-hidden="true"></span></button>
+        <nav id="navigation" class="full-navigation" aria-label="All sections">
+          <a href="#about" data-nav-key="about" class="nav-current" aria-current="location">About</a>
+          <a href="news.html" data-nav-key="news">News</a>
+          <a href="projects.html" data-nav-key="projects">Research Projects</a>
+          <a href="students.html" data-nav-key="students">Students</a>
+          <a href="publications.html" data-nav-key="publications">Publications</a>
+          <a href="conferences.html" data-nav-key="conferences">Conferences</a>
+          <a href="#teaching" data-nav-key="teaching">Teaching</a>
+          <a href="#recognition" data-nav-key="recognition">Recognition</a>
+          <a href="#contact" data-nav-key="contact">Contact</a>
+        </nav>
+      </div>
+    </div>
   </div>
 </header>
 <main id="main">

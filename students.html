@@ -19,7 +19,7 @@
   },
   "inLanguage": "en"
 }</script>
-<link rel="stylesheet" href="styles.css?v=20261220-2"><script src="script.js" defer></script>
+<link rel="stylesheet" href="styles.css?v=20261220-2"><script src="script.js?v=20261223-nav1" defer></script>
 <style>.mark{display:grid;place-items:center;background:var(--navy);color:var(--gold)}.radiation-emblem{width:29px;height:29px;position:relative;display:block}.radiation-emblem::before,.radiation-emblem::after{content:"";position:absolute;border-radius:50%}.radiation-emblem::before{inset:0;background:conic-gradient(from -30deg,var(--gold) 0deg 60deg,transparent 60deg 120deg,var(--gold) 120deg 180deg,transparent 180deg 240deg,var(--gold) 240deg 300deg,transparent 300deg 360deg);mask:radial-gradient(circle,transparent 0 33%,#000 34%);-webkit-mask:radial-gradient(circle,transparent 0 33%,#000 34%)}.radiation-emblem::after{width:7px;height:7px;background:var(--gold);left:50%;top:50%;transform:translate(-50%,-50%)}
 @media(min-width:851px) and (max-width:1350px){.header-inner{min-height:69px}.menu{display:block}.header-inner nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:18px 28px;flex-direction:column;align-items:stretch;box-shadow:0 12px 15px #142d3e15}.header-inner nav.open{display:flex}.header-inner nav a{font-size:16px;padding:8px}.header-inner nav .nav-contact{border:0}}
 .header-inner nav .nav-current{color:var(--teal);text-decoration:underline;text-underline-offset:5px}
@@ -41,8 +41,36 @@
 .student-photo-frame{position:relative;overflow:hidden;width:116px;height:116px;border:1px solid var(--line);background:#e5ecee}.student-photo-frame img{display:block;position:absolute;max-width:none;height:auto}
 .melis-frame img{width:195.67%;left:-68.27%;top:-61.54%}.alison-frame img{width:183.02%;left:-18.25%;top:-22.22%}
 @media(max-width:850px){.students-hero{padding:45px 0}.student-content{padding-top:32px;padding-bottom:48px}.student-group+.student-group{margin-top:40px}}@media(max-width:480px){.student-photo-frame{width:84px;height:84px}}
-</style></head><body><a href="#main" class="skip">Skip to content</a>
-<header class="site-header"><div class="container header-inner"><a href="/#home" class="brand" aria-label="Furkan Erdogan, home"><span class="mark" aria-hidden="true"><span class="radiation-emblem"></span></span><span>Furkan Erdogan<span class="brand-sub">Nuclear materials research</span></span></a><button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Main navigation"><a href="/#about">About</a><a href="news.html">News</a><a href="projects.html">Research Projects</a><a href="students.html" class="nav-current" aria-current="page">Students</a><a href="publications.html">Publications</a><a href="conferences.html">Conferences</a><a href="/#teaching">Teaching</a><a href="/#recognition">Recognition</a><a href="/#contact" class="nav-contact">Contact</a></nav></div></header>
+</style>  <link rel="stylesheet" href="navigation.css?v=20261223-nav1">
+</head><body><a href="#main" class="skip">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/#home" class="brand" aria-label="Furkan Erdogan, home"><span class="mark" aria-hidden="true"><span class="radiation-emblem"></span></span><span>Furkan Erdogan<span class="brand-sub">Nuclear materials research</span></span></a>
+    <div class="header-nav">
+      <nav class="primary-navigation" aria-label="Primary navigation">
+        <a href="/#about" data-nav-key="about">About</a>
+        <a href="news.html" data-nav-key="news">News</a>
+        <a href="projects.html" data-nav-key="projects">Research Projects</a>
+        <a href="students.html" data-nav-key="students" class="nav-current" aria-current="page">Students</a>
+        <a href="publications.html" data-nav-key="publications">Publications</a>
+      </nav>
+      <div class="menu-wrap">
+        <button type="button" class="menu" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation">Menu<span class="menu-chevron" aria-hidden="true"></span></button>
+        <nav id="navigation" class="full-navigation" aria-label="All sections">
+          <a href="/#about" data-nav-key="about">About</a>
+          <a href="news.html" data-nav-key="news">News</a>
+          <a href="projects.html" data-nav-key="projects">Research Projects</a>
+          <a href="students.html" data-nav-key="students" class="nav-current" aria-current="page">Students</a>
+          <a href="publications.html" data-nav-key="publications">Publications</a>
+          <a href="conferences.html" data-nav-key="conferences">Conferences</a>
+          <a href="/#teaching" data-nav-key="teaching">Teaching</a>
+          <a href="/#recognition" data-nav-key="recognition">Recognition</a>
+          <a href="/#contact" data-nav-key="contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
 <main id="main"><section class="students-hero"><div class="container"><a class="kicker" href="/">Return to homepage</a><h1>Students &amp; Research Collaborators</h1><p>Undergraduate research mentorship and collaborative graduate research advancing nuclear materials, radiation protection, and engineering at Virginia Commonwealth University.</p></div></section>
 <div class="container student-content"><section class="student-group" aria-labelledby="undergraduate-heading"><h2 id="undergraduate-heading">Undergraduate Research Mentees</h2><p class="student-group-intro">Undergraduate researchers working under my research mentorship at VCU, contributing to experimental and computational investigations across nuclear materials, radiation protection, and related engineering applications.</p><div class="student-grid">
 <article class="student-card">
