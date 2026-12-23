@@ -7,7 +7,7 @@
     const navLinks = Array.from(header.querySelectorAll('[data-nav-key]'));
     const isHome = location.pathname === '/' || location.pathname.endsWith('/index.html');
     const pageKey = isHome ? 'about' : location.pathname.split('/').pop().replace(/\.html$/, '');
-    const primaryKeys = new Set(['about','news','projects','students','publications']);
+    const primaryKeys = new Set(['about','news','projects','students','publications','insights']);
     const setOpen = open => {
       menu.setAttribute('aria-expanded', String(open));
       menu.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');

@@ -1,4 +1,4 @@
-/* Shared responsive navigation: five priority links and a full menu. */
+/* Shared responsive navigation: six priority links and a full menu. */
 .site-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
 .site-header .header-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
 .site-header .brand{flex:none}
@@ -15,13 +15,13 @@
 .header-inner #navigation.full-navigation.open{display:flex}
 .header-inner #navigation.full-navigation a{display:block;white-space:normal;padding:9px 12px;font-size:14px;line-height:1.45;color:var(--ink);text-decoration:none;border-left:2px solid transparent}
 .header-inner #navigation.full-navigation a:hover,.header-inner #navigation.full-navigation a.nav-current{color:var(--teal);background:var(--soft);border-left-color:var(--teal);text-decoration:none}
-@media(max-width:1080px) and (min-width:841px){
+@media(max-width:1240px) and (min-width:1051px){
   .site-header .header-inner{gap:16px}
   .header-inner .header-nav{gap:14px}
   .header-inner .primary-navigation{gap:14px}
   .header-inner .primary-navigation a{font-size:13px}
 }
-@media(max-width:840px){
+@media(max-width:1050px){
   .site-header .header-inner{min-height:69px;gap:12px}
   .header-inner .primary-navigation{display:none}
   .header-inner .header-nav{gap:0}
