@@ -1,0 +1,62 @@
+name: Sync publications and publish website
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 12 * * 1'
+  workflow_dispatch:
+
+concurrency:
+  group: academic-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - name: Check out latest website
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Update public publication records
+        run: python3 sync-publications.py
+      - name: Preserve last verified publication data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add publications.html publications-auto.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Synchronize verified scholarly publications'
+            git push origin HEAD:main
+          fi
+      - name: Prepare Pages
+        uses: actions/configure-pages@v5
+      - name: Package static website
+        run: |
+          mkdir -p _site
+          rsync -a --exclude='.git' --exclude='.github' --exclude='_site' --exclude='sync-publications.py' --exclude='publications-auto.json' --exclude='README.md' ./ _site/
+      - name: Upload website artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
