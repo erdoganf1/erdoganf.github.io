@@ -1,1 +1,106 @@
-[]
+[
+  {
+    "doi": "10.1016/j.compscitech.2025.111233",
+    "title": "Enhanced radiation shielding performance of tungsten borides-epoxy composites",
+    "year": 2025,
+    "category": "journal",
+    "venue": "Composites Science and Technology",
+    "authors": [
+      {
+        "name": "Furkan Erdogan",
+        "self": true
+      },
+      {
+        "name": "Santiago Bermudez",
+        "self": false
+      },
+      {
+        "name": "Reza Mohammadi",
+        "self": false
+      },
+      {
+        "name": "Jessika V. Rojas",
+        "self": false
+      }
+    ]
+  },
+  {
+    "doi": "10.1016/j.nme.2025.101972",
+    "title": "Effect of nickel on the FeCrAl alloy oxidation resistance in steam environment at high temperature (1000 °C)",
+    "year": 2025,
+    "category": "journal",
+    "venue": "Nuclear Materials and Energy",
+    "authors": [
+      {
+        "name": "Santiago Bermudez",
+        "self": false
+      },
+      {
+        "name": "Furkan Erdogan",
+        "self": true
+      },
+      {
+        "name": "Victoria Davis",
+        "self": false
+      },
+      {
+        "name": "Jessika V. Rojas",
+        "self": false
+      },
+      {
+        "name": "Rajnikant V. Umretiya",
+        "self": false
+      }
+    ]
+  },
+  {
+    "doi": "10.1016/j.radphyschem.2024.111884",
+    "title": "Gamma-ray and neutron attenuation of hafnium diboride-epoxy composites",
+    "year": 2024,
+    "category": "journal",
+    "venue": "Radiation Physics and Chemistry",
+    "authors": [
+      {
+        "name": "Furkan Erdogan",
+        "self": true
+      },
+      {
+        "name": "Braden Goddard",
+        "self": false
+      },
+      {
+        "name": "Reza Mohammadi",
+        "self": false
+      },
+      {
+        "name": "Jessika V. Rojas",
+        "self": false
+      }
+    ]
+  },
+  {
+    "doi": "10.1016/j.radphyschem.2025.113277",
+    "title": "Radiation shielding effectiveness of hafnium diboride-epoxy composites using MCNP simulation",
+    "year": 2026,
+    "category": "journal",
+    "venue": "Radiation Physics and Chemistry",
+    "authors": [
+      {
+        "name": "Randolph Snook",
+        "self": false
+      },
+      {
+        "name": "Furkan Erdogan",
+        "self": true
+      },
+      {
+        "name": "Jessika Rojas",
+        "self": false
+      },
+      {
+        "name": "Braden Goddard",
+        "self": false
+      }
+    ]
+  }
+]
